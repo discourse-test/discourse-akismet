@@ -18,10 +18,10 @@ en:
     akismet:
       title: "Akismet"
       confirm_spam: "Delete Post"
-      confirm_spam_description: "Agree with flag, delete the post and submit feedback to Akismet."
+      confirm_spam_description: "Agree with  flag, delete the post and submit feedback to Akismet."
       not_spam: "No"
-      not_spam_description: "Mark as not spam"
-      not_spam_complete: "Marked as not spam"
+      not_spam_description: "Mark this post as not spam"
+      test_added: "A text added for the test"
       confirm_delete: "Confirm Spam & Delete User"
       confirm_suspend: "Suspend User"
       confirm_suspend_description: "Agree with flag and suspend the user."
